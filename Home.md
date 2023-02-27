@@ -18,3 +18,7 @@ API achitecture
 Swagger Spec
 
 https://github.com/JavierVargasD/usertest/blob/master/src/main/resources/swagger.yaml
+
+A postman collection to test the API:
+
+[Postman collection](https://github.com/JavierVargasD/usertest/blob/master/UserTest.postman_collection.json)
